@@ -1,10 +1,10 @@
 {
   "name": "dshgo-context-panel",
-  "version": "0.1.1",
-  "title": { "zh": "上下文监控", "en": "Context Monitor" },
+  "version": "0.1.2",
+  "title": { "zh": "上下文监控面板", "en": "Context Monitor Panel" },
   "summary": {
-    "zh": "原生查看上下文占用、用量趋势、工具与文件活动、压缩状态，以及可选本地归档的 7/30 天统计。",
-    "en": "Native context pressure, usage trends, tool and file activity, compaction state, and optional local 7/30-day insights."
+    "zh": "原生查看上下文占用、用量趋势、工具与文件活动、压缩状态、可选本地归档的 7/30 天统计，以及按模型的用量费用估算。",
+    "en": "Native context pressure, usage trends, tool and file activity, compaction state, optional local 7/30-day insights, and per-model usage cost estimates."
   },
   "category": "productivity",
   "screenshots": [
