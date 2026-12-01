@@ -1,6 +1,6 @@
 {
   "name": "dshgo-context-panel",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "title": { "zh": "上下文监控", "en": "Context Monitor" },
   "summary": {
     "zh": "原生查看上下文占用、用量趋势、工具与文件活动、压缩状态，以及可选本地归档的 7/30 天统计。",
