@@ -1,0 +1,15 @@
+{
+  "name": "dshgo-context-panel",
+  "version": "0.1.0",
+  "title": { "zh": "上下文监控", "en": "Context Monitor" },
+  "summary": {
+    "zh": "原生查看上下文占用、用量趋势、工具与文件活动、压缩状态，以及可选本地归档的 7/30 天统计。",
+    "en": "Native context pressure, usage trends, tool and file activity, compaction state, and optional local 7/30-day insights."
+  },
+  "category": "productivity",
+  "screenshots": [
+    "https://raw.githubusercontent.com/LingMowen/dshgo-context-panel/26042c4bc65761c46356415844a92aa3dc8eeaba/preview/native-round-20261201-1796102785850/native-overview-trend-fleet-light.png",
+    "https://raw.githubusercontent.com/LingMowen/dshgo-context-panel/26042c4bc65761c46356415844a92aa3dc8eeaba/preview/native-round-20261201-1796102785850/native-overview-trend-fleet-dark.png"
+  ],
+  "homepage": "https://github.com/LingMowen/dshgo-context-panel"
+}
